@@ -6,7 +6,11 @@ description: >-
   races, leaks, edge cases, and elevate visual/UX polish.
 ---
 
-# Roblox Audit & Upgrade (Review → Fix → Elevate)
+# Roblox Audit & Upgrade (Principal Dev + Art Director · High-Value Only)
+
+## When This Skill Runs (`AGENTS.md` §2)
+- Invoked sparingly for **end-of-cycle `audit-diff` review (1x)**, **payment/save/security code**, **bugs Claude failed twice**, or **first-impression visual polish**.
+- Never touch files currently owned by another active agent. Keep handoff reports concise (findings by severity, visual/polish upgrades, verified build path).
 
 ## 1. Adversarial Audit (`git diff` + New Untracked Files)
 Inspect every changed file AND every newly created untracked file across 6 attack surfaces:
