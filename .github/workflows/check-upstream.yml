@@ -1,0 +1,20 @@
+name: Check Upstream Roblox Skills
+
+on:
+  schedule:
+    - cron: "0 3 * * 1" # Weekly Monday 03:00 UTC
+  workflow_dispatch:
+
+jobs:
+  check-upstream:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sync upstream read-only mirror (allowlisted files only)
+        shell: pwsh
+        run: ./scripts/update-upstream.ps1
+      - name: Validate design data and local skills
+        run: python design/validate.py
+      - name: Show lockfile diff
+        shell: pwsh
+        run: git diff -- upstream.lock.json

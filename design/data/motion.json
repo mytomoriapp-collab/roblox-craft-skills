@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0.0",
+  "topic": "motion",
+  "ui_motion": {
+    "hover_scale": { "v": 1.04, "p": "opinion" },
+    "press_scale": { "v": 0.95, "p": "opinion" },
+    "button_tween_s": { "v": 0.12, "p": "opinion" },
+    "modal_pop_s": { "v": 0.22, "p": "opinion", "src": "EasingStyle.Back Out" },
+    "toast_slide_s": { "v": 0.2, "p": "opinion" }
+  },
+  "combat_motion": {
+    "hitstop_light_s": { "v": 0.055, "p": "field", "src": "Pose-only freeze, camera/input remain live" },
+    "hitstop_finisher_s": { "v": 0.085, "p": "field", "src": "3rd-hit & Ultimate contact punch" },
+    "combo_3_durations_s": { "v": [0.27, 0.31, 0.345], "p": "field" },
+    "anticipation_share": { "v": 0.15, "p": "opinion", "src": "Wind-up before active strike frame" },
+    "follow_through_share": { "v": 0.45, "p": "opinion", "src": "Recovery settle with recoil" }
+  }
+}

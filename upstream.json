@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "allowedExtensions": [".md", ".json", ".luau", ".jpg", ".jpeg", ".png", ".txt"],
+  "blockedPatterns": [".sh", ".ps1", ".bat", ".cmd", ".exe", ".dll", ".py", ".js", ".mjs", ".vbs"],
+  "sources": [
+    {
+      "id": "rodesigner-roblox-skills",
+      "repo": "https://github.com/RoDesignerAI/roblox-skills.git",
+      "branch": "main",
+      "license": "MIT",
+      "skillsRoot": "plugins/roblox-skills/skills",
+      "designRoot": "design/data",
+      "includeSkills": [
+        "roblox-ui-layout",
+        "roblox-ui-mobile",
+        "roblox-ui-typography",
+        "roblox-character-design",
+        "roblox-character-motion",
+        "roblox-blender-export",
+        "roblox-bots-npcs",
+        "roblox-combat-tools",
+        "roblox-feel-audio-vfx",
+        "roblox-fun-effects",
+        "roblox-audio",
+        "roblox-engine-2026",
+        "roblox-pitfalls",
+        "roblox-data-saves",
+        "roblox-match-flow",
+        "roblox-store-art-pack",
+        "roblox-launch-benchmarks"
+      ]
+    }
+  ]
+}

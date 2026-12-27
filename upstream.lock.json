@@ -1,0 +1,37 @@
+{
+    "schemaVersion":  1,
+    "updatedAtUtc":  "2026-12-27T11:26:45Z",
+    "sources":  [
+                    {
+                        "id":  "rodesigner-roblox-skills",
+                        "repo":  "https://github.com/RoDesignerAI/roblox-skills.git",
+                        "branch":  "main",
+                        "license":  "MIT",
+                        "commit":  "93eac880d8997ee2150e5e6e5452018d4b450df2",
+                        "commitDate":  "2026-12-27T02:09:34+09:00",
+                        "syncedAtUtc":  "2026-12-27T11:26:45Z",
+                        "designFiles":  6,
+                        "skillsCount":  17,
+                        "blockedFiles":  14,
+                        "skills":  [
+                                       "roblox-audio",
+                                       "roblox-blender-export",
+                                       "roblox-bots-npcs",
+                                       "roblox-character-design",
+                                       "roblox-character-motion",
+                                       "roblox-combat-tools",
+                                       "roblox-data-saves",
+                                       "roblox-engine-2026",
+                                       "roblox-feel-audio-vfx",
+                                       "roblox-fun-effects",
+                                       "roblox-launch-benchmarks",
+                                       "roblox-match-flow",
+                                       "roblox-pitfalls",
+                                       "roblox-store-art-pack",
+                                       "roblox-ui-layout",
+                                       "roblox-ui-mobile",
+                                       "roblox-ui-typography"
+                                   ]
+                    }
+                ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0.0",
+  "topic": "layout",
+  "safe_frames_px": {
+    "galaxy_a06_landscape": { "v": [705, 280], "p": "documented", "src": "Studio Play preset 800x360 safe inset" },
+    "iphone_17_pro_landscape": { "v": [750, 323], "p": "documented", "src": "Studio Play preset 874x402 safe inset" },
+    "small_phone_landscape": { "v": [568, 320], "p": "measured", "src": "Minimum supported phone viewport" },
+    "ipad_4_3": { "v": [1024, 768], "p": "measured", "src": "Tablet 4:3 verification preset" },
+    "desktop_1080p": { "v": [1920, 1080], "p": "measured", "src": "Standard desktop viewport" }
+  },
+  "floors_px": {
+    "touch_target_min_px": { "v": 44, "p": "documented", "src": "Mobile ergonomics & Roblox CoreUI floor" },
+    "topbar_strip_px": { "v": 58, "p": "documented", "src": "Read GuiService.TopbarInset dynamically" },
+    "bottom_home_margin_px": { "v": 14, "p": "field", "src": "Dynamic Island / home indicator clearance" },
+    "body_text_min_px": { "v": 12, "p": "opinion", "src": "Readable on 360px-tall Android phones" }
+  },
+  "reserved_zones": {
+    "thumbstick_keep_phone_px": { "v": [110, 100], "p": "documented", "src": "Bottom-left dynamic thumbstick zone" },
+    "jump_keep_phone_px": { "v": [95, 90], "p": "documented", "src": "Bottom-right jump button keep box" },
+    "center_viewport_clear_share": { "v": 0.55, "p": "opinion", "src": "Keep central combat view unobstructed" }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0.0",
+  "topic": "vfx",
+  "five_layer_formula": {
+    "layers": {
+      "v": ["telegraph", "impact_flash_xflare", "shockwave_ring", "gpu_particle_burst", "aftermath_trail"],
+      "p": "field",
+      "src": "Standard commercial Roblox anime/arcade combat VFX stack"
+    }
+  },
+  "mobile_budget": {
+    "target_ram_max_mb": { "v": 2000, "p": "documented", "src": "2GB low-end Android crash prevention" },
+    "concurrent_beams_soft_max": { "v": 24, "p": "field", "src": "Engine has an undocumented rendered Beam ceiling" },
+    "burst_particles_normal_max": { "v": 36, "p": "field", "src": "3rd-hit / Ultimate burst ceiling" },
+    "burst_particles_lowgfx_max": { "v": 0, "p": "field", "src": "LowGFX skips heavy emitters and tweens" },
+    "minion_clone_per_frame_max": { "v": 2, "p": "measured", "src": "Prevents frame hitch during siege waves" }
+  }
+}
